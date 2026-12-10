@@ -1,0 +1,43 @@
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and lock files
+~$*
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary PowerPoint and Office lock files
+ppt/~$*
+Documents/~$*
+*.pptx.tmp
+*.docx.tmp
+*.xlsx.tmp
